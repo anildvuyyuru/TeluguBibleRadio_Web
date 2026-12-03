@@ -1,0 +1,161 @@
+.aboutus-who__inner {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 56px;
+  align-items: center;
+}
+
+.aboutus-img {
+  width: 100%;
+  border-radius: var(--radius-lg);
+  object-fit: cover;
+  aspect-ratio: 4 / 3;
+}
+
+.aboutus-who h1,
+.aboutus-mv h2,
+.aboutus-identity-community h2,
+.aboutus-beliefs h2,
+.aboutus-belief h3 {
+  font-family: Arial, "Helvetica Neue", sans-serif;
+  text-transform: uppercase;
+  font-weight: 400;
+}
+
+.aboutus-who h1 {
+  font-size: clamp(1.8rem, 3.4vw, 2.8rem);
+}
+
+.aboutus-who__verse {
+  margin: 18px 0;
+  font-weight: 600;
+  color: var(--tbr-red);
+}
+
+.aboutus-who__verse span {
+  white-space: nowrap;
+}
+
+.aboutus-who p,
+.aboutus-identity-community p,
+.aboutus-mv p,
+.aboutus-belief p {
+  color: var(--ink-soft);
+  line-height: 1.75;
+  font-size: 1.04rem;
+}
+
+.aboutus-who__verse {
+  color: var(--tbr-red);
+}
+
+.aboutus-mv {
+  background: var(--manuscript-deep);
+  padding-bottom: 32px;
+}
+
+.aboutus-mv__grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+}
+
+.aboutus-mv article {
+  padding-top: 0;
+}
+
+.aboutus-mv h2,
+.aboutus-identity-community h2 {
+  display: inline-block;
+  padding-bottom: 12px;
+  border-bottom: 3px solid var(--tbr-red);
+}
+
+.aboutus-mv p {
+  margin-top: 16px;
+}
+
+.aboutus-identity-community {
+  background: var(--manuscript-deep);
+  padding-top: 32px;
+}
+
+.aboutus-identity-community__grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+}
+
+.aboutus-identity-community p {
+  margin-top: 16px;
+  max-width: 70ch;
+}
+
+.aboutus-beliefs {
+  background: var(--manuscript-deep);
+  padding-top: 32px;
+}
+
+.aboutus-beliefs__grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 40px 28px;
+  margin: 32px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.aboutus-belief {
+  display: block;
+}
+
+.aboutus-belief h3 {
+  margin-bottom: 8px;
+  font-size: 1.3rem;
+  font-weight: 600;
+}
+
+.aboutus-beliefs__lead {
+  max-width: 640px;
+  margin: 14px auto 0;
+  color: var(--ink-soft);
+  font-size: 1.05rem;
+  line-height: 1.6;
+  font-weight: 400;
+  text-align: center;
+}
+
+.aboutus-beliefs h2 {
+  font-size: clamp(1.8rem, 3vw, 2.4rem);
+  text-align: center;
+}
+
+@media (max-width: 860px) {
+  .aboutus-who__inner,
+  .aboutus-mv__grid,
+  .aboutus-identity-community__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .aboutus-beliefs__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 560px) {
+  .aboutus-mv {
+    padding-bottom: 24px;
+  }
+
+  .aboutus-identity-community {
+    padding-top: 24px;
+  }
+
+  .aboutus-beliefs {
+    padding-top: 24px;
+  }
+
+  .aboutus-beliefs__grid {
+    grid-template-columns: 1fr;
+  }
+}
