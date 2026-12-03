@@ -16,4 +16,13 @@ describe("App", () => {
     ).map((section) => section.id);
     expect(sectionIds).toEqual(["home", "welcome", "programs", "about"]);
   });
+
+  it("renders the About Us page for the #about-us hash", () => {
+    window.location.hash = "#about-us";
+    const { container } = render(<App />);
+    expect(container.querySelector("#who-we-are")).toBeInTheDocument();
+    expect(container.querySelector("#home")).not.toBeInTheDocument();
+    expect(screen.getByRole("contentinfo")).toBeInTheDocument();
+    window.location.hash = "";
+  });
 });

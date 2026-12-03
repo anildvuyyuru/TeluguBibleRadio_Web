@@ -9,7 +9,10 @@
 }
 
 .programs__head h2 {
-  font-size: clamp(1.8rem, 3vw, 2.4rem);
+  font-size: clamp(1.25rem, 2.2vw, 2rem);
+  font-family: Arial, "Helvetica Neue", sans-serif;
+  font-weight: 400;
+  text-transform: uppercase;
 }
 
 .programs__head p {
@@ -33,8 +36,10 @@
 }
 
 .programs__text h3 {
-  font-size: 1.3rem;
-  font-weight: 600;
+  font-size: 1.1rem;
+  font-family: Arial, "Helvetica Neue", sans-serif;
+  font-weight: 400;
+  text-transform: uppercase;
 }
 
 .programs__text p {

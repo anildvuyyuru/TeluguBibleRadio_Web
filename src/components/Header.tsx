@@ -4,7 +4,8 @@ import "./Header.css";
 const NAV_LINKS = [
   { label: "Home", href: "#home" },
   { label: "Programs", href: "#programs" },
-  { label: "About", href: "#about" },
+  { label: "Founder", href: "#about" },
+  { label: "About Us", href: "#about-us" },
   { label: "Contact", href: "#footer" },
 ];
 
